@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grand Opening</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #c351b7, #e00606);
+      color: #ffffff;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .container {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 60px;
+      background: linear-gradient(to top, #ffbf00, #eeff00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .welcome-text {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .date {
+      font-size: 26px;
+      margin: 30px 0 10px;
+      font-weight: bold;
+    }
+
+    .details {
+      font-size: 14px;
+      color: #f7f5f5;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.5;
+    }
+
+    /* Offer Box - Bottom Right (slightly higher) */
+    .offer-box {
+      position: fixed;
+      bottom: 100px; /* increased from 30px */
+      right: 30px;
+      background-color: #f7f3f3;
+      color: #3e11e3;
+      padding: 20px 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(60, 1, 42, 0.9);
+      z-index: 3;
+      text-align: center;
+    }
+
+    .offer-box h2 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .btn {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #0d00ff;
+      color: rgb(248, 248, 248);
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    /* Decorative Ribbon */
+    .ribbon {
+      position: absolute;
+      width: 200%;
+      height: 200%;
+      background: repeating-linear-gradient(
+        45deg,
+        rgb(127, 173, 128),
+        rgb(61, 157, 83) 10px,
+        transparent 10px,
+        transparent 20px
+      );
+      opacity: 0.1;
+      transform: rotate(-45deg);
+      z-index: 0;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="ribbon"></div>
+
+  <div class="container">
+    <div class="welcome-text">WELCOME TO</div>
+    <h1>GRAND OPENING</h1>
+    <div class="date">AUGUST 8TH</div>
+    <div class="details">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer elementum velit feugiat vehicula accumsan. Vivamus at sapien in diam dapibus feugiat.
+    </div>
+  </div>
+
+  <!-- OFFER BOX -->
+  <div class="offer-box">
+    <h2>50% OFF</h2>
+    <a href="#" class="btn">SHOP NOW</a>
+  </div>
+</body>
+</html>
+
+
+   
